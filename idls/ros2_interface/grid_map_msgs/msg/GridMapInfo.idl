@@ -1,0 +1,17 @@
+#ifndef ROS2_INTERFACE_GRID_MAP_MSGS_MSG_GRIDMAPINFO_IDL_
+#define ROS2_INTERFACE_GRID_MAP_MSGS_MSG_GRIDMAPINFO_IDL_
+
+#include "geometry_msgs/msg/Pose.idl"
+
+module grid_map_msgs {
+  module msg {
+    struct GridMapInfo {
+      double resolution;
+      double length_x;
+      double length_y;
+      geometry_msgs::msg::Pose pose;
+    };
+  };
+};
+
+#endif // ROS2_INTERFACE_GRID_MAP_MSGS_MSG_GRIDMAPINFO_IDL_
