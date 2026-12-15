@@ -1,0 +1,22 @@
+#ifndef ROS2_INTERFACE_GRID_MAP_MSGS_MSG_GRIDMAP_IDL_
+#define ROS2_INTERFACE_GRID_MAP_MSGS_MSG_GRIDMAP_IDL_
+
+#include "grid_map_msgs/msg/GridMapInfo.idl"
+#include "std_msgs/msg/Float32MultiArray.idl"
+#include "std_msgs/msg/Header.idl"
+
+module grid_map_msgs {
+  module msg {
+    struct GridMap {
+      std_msgs::msg::Header header;
+      grid_map_msgs::msg::GridMapInfo info;
+      sequence<string> layers;
+      sequence<string> basic_layers;
+      sequence<std_msgs::msg::Float32MultiArray> data;
+      uint16 outer_start_index;
+      uint16 inner_start_index;
+    };
+  };
+};
+
+#endif // ROS2_INTERFACE_GRID_MAP_MSGS_MSG_GRIDMAP_IDL_
